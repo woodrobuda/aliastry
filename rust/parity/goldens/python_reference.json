@@ -1,0 +1,237 @@
+{
+  "audit": [
+    {
+      "action": "search",
+      "actor": "read-clerk",
+      "details": {
+        "candidates_scored": 2,
+        "fields": [
+          "birth_year",
+          "first_name",
+          "last_name"
+        ],
+        "results": 2
+      },
+      "entity_type": "person"
+    },
+    {
+      "action": "read_reviews",
+      "actor": "read-clerk",
+      "details": {
+        "results": 0,
+        "state": "accepted"
+      },
+      "entity_type": "review"
+    },
+    {
+      "action": "read_reviews",
+      "actor": "read-clerk",
+      "details": {
+        "results": 0,
+        "state": "resolved"
+      },
+      "entity_type": "review"
+    },
+    {
+      "action": "read_reviews",
+      "actor": "read-clerk",
+      "details": {
+        "results": 0,
+        "state": "pending"
+      },
+      "entity_type": "review"
+    },
+    {
+      "action": "read_reviews",
+      "actor": "read-clerk",
+      "details": {
+        "results": 0,
+        "state": "rejected"
+      },
+      "entity_type": "review"
+    },
+    {
+      "action": "read_person",
+      "actor": "read-clerk",
+      "details": {},
+      "entity_type": "person"
+    },
+    {
+      "action": "create_token",
+      "actor": "cli",
+      "details": {
+        "actor": "read-clerk",
+        "role": "read"
+      },
+      "entity_type": "api_token"
+    },
+    {
+      "action": "add_person",
+      "actor": "write-user",
+      "details": {
+        "external_system": null,
+        "fields": [
+          "first_name",
+          "last_name",
+          "ssn"
+        ]
+      },
+      "entity_type": "person"
+    },
+    {
+      "action": "create_token",
+      "actor": "cli",
+      "details": {
+        "actor": "write-user",
+        "role": "write"
+      },
+      "entity_type": "api_token"
+    },
+    {
+      "action": "add_person",
+      "actor": "seed",
+      "details": {
+        "external_system": null,
+        "fields": [
+          "first_name",
+          "last_name",
+          "birth_year"
+        ]
+      },
+      "entity_type": "person"
+    },
+    {
+      "action": "add_person",
+      "actor": "seed",
+      "details": {
+        "external_system": null,
+        "fields": [
+          "first_name",
+          "last_name",
+          "birth_year"
+        ]
+      },
+      "entity_type": "person"
+    },
+    {
+      "action": "read_person",
+      "actor": "viewer",
+      "details": {},
+      "entity_type": "person"
+    },
+    {
+      "action": "unmerge",
+      "actor": "admin",
+      "details": {
+        "merge_id": 1
+      },
+      "entity_type": "person"
+    },
+    {
+      "action": "read_person",
+      "actor": "viewer",
+      "details": {},
+      "entity_type": "person"
+    },
+    {
+      "action": "lookup_external_id",
+      "actor": "viewer",
+      "details": {
+        "system_id": "reg"
+      },
+      "entity_type": "person"
+    },
+    {
+      "action": "merge",
+      "actor": "admin",
+      "details": {
+        "merge_id": 1,
+        "target_root": 1
+      },
+      "entity_type": "person"
+    },
+    {
+      "action": "search",
+      "actor": "viewer",
+      "details": {
+        "candidates_scored": 2,
+        "fields": [
+          "first_name",
+          "last_name",
+          "ssn"
+        ],
+        "results": 2
+      },
+      "entity_type": "person"
+    },
+    {
+      "action": "link_external_id",
+      "actor": "clerk",
+      "details": {
+        "system_id": "reg"
+      },
+      "entity_type": "person"
+    },
+    {
+      "action": "add_person",
+      "actor": "clerk",
+      "details": {
+        "external_system": null,
+        "fields": [
+          "first_name",
+          "last_name",
+          "birth_year"
+        ]
+      },
+      "entity_type": "person"
+    },
+    {
+      "action": "add_person",
+      "actor": "clerk",
+      "details": {
+        "external_system": null,
+        "fields": [
+          "first_name",
+          "last_name",
+          "birth_year",
+          "ssn"
+        ]
+      },
+      "entity_type": "person"
+    }
+  ],
+  "audit_before_unmerge_actions": [
+    "read_person",
+    "lookup_external_id",
+    "merge",
+    "search",
+    "link_external_id",
+    "add_person",
+    "add_person"
+  ],
+  "csrf_present": true,
+  "edges": {
+    "bad_review_state": true,
+    "review_actor_clerk": true,
+    "search_needs_block": true,
+    "unknown_field": true,
+    "unmerge_order": true
+  },
+  "http_mask": "***-**-9999",
+  "http_ssn_absent": true,
+  "http_status": 201,
+  "lookup_after_merge": 1,
+  "masked": "***-**-9999",
+  "merge_source_status": "merged",
+  "restored_primary": 2,
+  "restored_status": "active",
+  "search_cpid": 1,
+  "search_exact": true,
+  "ssn_absent": true,
+  "ui_escaped": true,
+  "ui_has_compare": true,
+  "ui_login": 303,
+  "ui_read_only": true,
+  "ui_status": 200,
+  "ui_weight": true
+}
