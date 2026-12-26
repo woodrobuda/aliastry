@@ -39,3 +39,8 @@ reason = "mcp 1.29.0 is an exact pin of semgrep (still mcp==1.29.0 on semgrep 1.
 id = "GHSA-53pm-wgxf-c6qf"
 ignoreUntil = 2027-02-13T00:00:00Z
 reason = "wcmatch 8.5.2 is an exact resolution of semgrep's wcmatch~=8.3 pin (still ~=8.3 on semgrep 1.189.0, the newest release checked 2026-12-13; CI-only scanner in requirements/ci-tools-requirements.txt). Fixed wcmatch is 11.2, which requires Python>=3.11 and is rejected by that pin. Not shipped and not used at runtime; wcmatch is not in runtime or AI requirements. semgrep only matches include/exclude paths of the tree being scanned. Re-check when semgrep accepts wcmatch>=11.2."
+
+[[IgnoredVulns]]
+id = "GHSA-5fhc-4v76-7q52"
+ignoreUntil = 2027-02-13T00:00:00Z
+reason = "wcmatch 8.5.2 is an exact resolution of semgrep's wcmatch~=8.3 pin (CI-only scanner in requirements/ci-tools-requirements.txt). Not shipped and not used at runtime; wcmatch is not in runtime or AI requirements. Re-check when semgrep relaxes the wcmatch pin."
